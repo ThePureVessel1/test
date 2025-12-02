@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join Membership</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f4f4f9;
+            color: #333;
+        }
+
+        header {
+            background: #4B6FFF;
+            padding: 40px 20px;
+            text-align: center;
+            color: white;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+
+        .container {
+            max-width: 700px;
+            margin: 40px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        }
+
+        .benefits {
+            margin-bottom: 30px;
+        }
+
+        .benefits h2 {
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+        }
+
+        .benefits ul {
+            line-height: 1.7;
+        }
+
+        form label {
+            display: block;
+            margin: 15px 0 5px;
+            font-weight: bold;
+        }
+
+        form input, form textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-size: 1rem;
+        }
+
+        form button {
+            margin-top: 20px;
+            width: 100%;
+            padding: 15px;
+            border: none;
+            background: #4B6FFF;
+            color: white;
+            font-size: 1.1rem;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        form button:hover {
+            background: #3358e6;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #777;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Join Our Membership</h1>
+    <p>One-time access to premium content</p>
+</header>
+
+<div class="container">
+    <section class="benefits">
+        <h2>What You Get</h2>
+        <ul>
+            <li>✔ Exclusive access to members-only content</li>
+            <li>✔ Special downloads & resources</li>
+            <li>✔ Private community access</li>
+            <li>✔ Lifetime one-time membership</li>
+        </ul>
+    </section>
+
+    <hr>
+
+    <section class="signup">
+        <h2>Sign Up</h2>
+        <p>Fill out the form below to join:</p>
+
+        <form action="#" method="POST">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="message">Message (optional)</label>
+            <textarea id="message" name="message" rows="4"></textarea>
+
+            <button type="submit">Join Now</button>
+        </form>
+    </section>
+</div>
+
+<footer>
+    © 2025 Your Membership Name — All Rights Reserved
+</footer>
+
+</body>
+</html>
